@@ -11,7 +11,7 @@ Features
 - Reviews and ratings
 Tech Stack
 
-Node.js · Express.js · MongoDB · EJS · Bootstrap
+Node.js · Express.js · MongoDB · EJS · Bootstrap.
 
 Live Demo
 
