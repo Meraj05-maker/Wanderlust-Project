@@ -1,6 +1,6 @@
 # Wanderlust – Stay Listing & Discovery Platform
 
-Wanderlust is a full-stack, Airbnb-inspired web application where users can explore stays, create property listings, upload photos, view locations on interactive maps, and share reviews.
+Wanderlust is a Full-Stack, Airbnb-inspired web application where users can explore stays, create property listings, upload photos, view locations on interactive maps, and share reviews.
 
 The application includes authentication and authorization, allowing only listing owners to edit or delete their listings and only review authors to delete their reviews.
 
