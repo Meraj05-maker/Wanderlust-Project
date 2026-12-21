@@ -115,7 +115,7 @@ node app.js
 **6. Open your browser and visit:**
 
 ```text
-http://localhost:8080
+http://localhost:8080/listings
 ```
 
 ## Data Models
