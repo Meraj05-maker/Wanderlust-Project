@@ -1,10 +1,25 @@
 # Wanderlust – Stay Listing & Discovery Platform
 
-Wanderlust is a Full-Stack, Airbnb-inspired web application where users can explore stays, create property listings, upload photos, view locations on interactive maps, and share reviews.
+Wanderlust is a full-stack, Airbnb-inspired web application where users can explore stays, create property listings, upload photos, view locations on interactive maps, and share reviews.
 
 The application includes authentication and authorization, allowing only listing owners to edit or delete their listings and only review authors to delete their reviews.
 
 **Live Demo:** https://wanderlust-project-qjoq.onrender.com
+
+## Contents
+
+| Section | Description |
+|---|---|
+| [Screenshots](#screenshots) | Visual previews of the application's home page, listing details, reviews, and maps. |
+| [Features](#features) | Key functionalities available to users. |
+| [Tech Stack](#tech-stack) | Technologies and tools used to build the application. |
+| [Environment Variables](#environment-variables) | Configuration and credentials required to run the project. |
+| [Run Locally](#run-locally) | Step-by-step instructions for setting up and running the project locally. |
+| [Data Models](#data-models) | Overview of the MongoDB models and their stored information. |
+| [Application Routes](#application-routes) | Main API routes, their purposes, and access permissions. |
+| [Project Structure](#project-structure) | Overview of the folder organization and MVC architecture. |
+| [Future Improvements](#future-improvements) | Planned features and enhancements. |
+| [Author](#author) | Project developer and GitHub profile. |
 
 ## Screenshots
 
@@ -70,33 +85,33 @@ MAP_TOKEN=your_mapbox_public_token
 
 ### Installation
 
-1. Clone the repository:
+**1. Clone the repository:**
 
 ```bash
 git clone https://github.com/Meraj05-maker/Wanderlust-Project.git
 ```
 
-2. Navigate to the project directory:
+**2. Navigate to the project directory:**
 
 ```bash
 cd Wanderlust-Project
 ```
 
-3. Install dependencies:
+**3. Install dependencies:**
 
 ```bash
 npm install
 ```
 
-4. Create and configure the `.env` file with the required environment variables.
+**4. Create and configure the `.env` file** with the required environment variables.
 
-5. Start the application:
+**5. Start the application:**
 
 ```bash
 node app.js
 ```
 
-6. Open your browser and visit:
+**6. Open your browser and visit:**
 
 ```text
 http://localhost:8080
